@@ -1,0 +1,36 @@
+name: Mirror the organization README
+
+# Once a day, copy the README of the ThePaperTrailTeam organization profile
+# into README.md. Edit that README, not this one.
+on:
+  schedule:
+    - cron: "37 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror-readme
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Copy the organization README
+        run: curl -fsSL https://raw.githubusercontent.com/ThePaperTrailTeam/.github/main/profile/README.md -o README.md
+
+      - name: Commit and push
+        run: |
+          if git diff --quiet; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git config user.name "Stiven Gjekaj"
+          git config user.email "stivenagostingjekaj@gmail.com"
+          git commit -am "Copy the organization README"
+          git push
