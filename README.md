@@ -13,6 +13,7 @@
 ## 🚧 Building Right Now
 
 - **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `v0.4-alpha`
+- **🎈 [EditPlayerData](https://github.com/ThePaperTrailTeam/EditPlayerData)** · Fork of the BTD6 mod by MaliciousFiles that edits your player data, kept working on new game updates and with more settings · `C#` `MelonLoader` `v1.7.1`
 
 ## 🎮 Games
 
@@ -55,7 +56,7 @@ Small crew, multi-engine mindset. Reach out if you want to collaborate or playte
 
 **Engines & Graphics**
 
-<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/engines.svg" alt="Unity, Godot, Fabric, OpenGL ES, SDL" />
+<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/engines.svg" alt="Unity, Godot, Fabric, MelonLoader, OpenGL ES, SDL" />
 
 **Languages**
 
